@@ -20,5 +20,12 @@ export const galleryEvents: { id: string; src: string; alt: string; width: numbe
   { id: "imgE20", src: "/blogPhotos/austinMarathon26/austinMarathon_capitol_and_johny.JPG", alt: "Capitol and Johny at Austin Marathon finish line", width: 800, height: 600 },
   { id: "imgE21", src: "/blogPhotos/austinMarathon26/austinMarathon_team_photo_with_medals.jpg", alt: "Team photo with medals at Austin Marathon", width: 800, height: 600 },
   { id: "imgE22", src: "/blogPhotos/austinMarathon26/austinMarathon_medals_with_bbq.JPG", alt: "Austin Marathon medals with BBQ celebration", width: 800, height: 600 },
+  { id: "imgE23", src: "/gallery/events/2026-season/938213818_18507386854097242_8022176038429641875_n.jpg", alt: "Grizzly Bear Running Club group at a 2026 season race", width: 1440, height: 1440 },
+  { id: "imgE24", src: "/gallery/events/2026-season/943667314_18507386866097242_3077069429640799700_n.jpg", alt: "Grizzly Bear Running Club runners together during the 2026 season", width: 1440, height: 1440 },
+  { id: "imgE25", src: "/gallery/events/2026-season/948725236_18607830052071603_8060168423583472033_n.jpg", alt: "Club members at a 2026 race event", width: 2316, height: 3088 },
+  { id: "imgE26", src: "/gallery/events/2026-season/948755460_18507386881097242_7274379179655893350_n.jpg", alt: "Grizzly Bear Running Club crew at a 2026 race", width: 1440, height: 1440 },
+  { id: "imgE27", src: "/gallery/events/2026-season/948798305_18607826767071603_1049217856917782560_n.jpg", alt: "Race day moment from the 2026 season", width: 3072, height: 4096 },
+  { id: "imgE28", src: "/gallery/events/2026-season/950620014_18607830202071603_8668620733767648055_n.jpg", alt: "Grizzly Bear Running Club at a 2026 race", width: 3072, height: 4096 },
+  { id: "imgE29", src: "/gallery/events/2026-season/950701957_18607830097071603_3171400404867282603_n.jpg", alt: "Club runners after a 2026 season race", width: 2316, height: 3088 },
 ];
 export default galleryEvents;

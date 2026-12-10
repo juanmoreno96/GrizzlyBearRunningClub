@@ -157,86 +157,41 @@ export default function Home() {
                 {/* Upcoming Events Section */}
                 <section className="py-32 bg-surface-container-low">
                   <div className="max-w-7xl mx-auto px-6">
-                    <div className="flex flex-col md:flex-row justify-between items-end mb-16 gap-4">
+                    <div className="flex flex-col md:flex-row justify-between items-end mb-10 gap-4">
                       <div>
                         <span className="font-label text-secondary tracking-widest uppercase text-xs mb-2 block">The Calendar</span>
                         <h2 className="font-headline text-primary-container text-4xl font-bold tracking-tight">Upcoming Events</h2>
                       </div>
                       <Link className="text-on-surface-variant font-label text-sm uppercase tracking-widest hover:text-primary transition-colors" href="/events">
-                        View All Events
+                        View 2026 Highlights
                       </Link>
                     </div>
 
-                    <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
-                      {/* Event Card 1 */}
-                      <div className="group bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500">
-                        <div className="aspect-[16/10] overflow-hidden relative">
+                    <div className="bg-surface-container-lowest rounded-xl overflow-hidden shadow-sm">
+                      <div className="grid grid-cols-1 md:grid-cols-12">
+                        <div className="md:col-span-5 relative min-h-[260px]">
                           <Image
-                            src="/gallery/events/runningBearthreecasa5k.jpg"
-                            alt="Marathon"
+                            src="/gallery/events/2026-season/938213818_18507386854097242_8022176038429641875_n.jpg"
+                            alt="Grizzly Bear Running Club group at a 2026 season race"
                             fill
-                            className="object-cover group-hover:scale-105 transition-transform duration-700"
+                            className="object-cover"
                           />
                         </div>
-                        <div className="p-8">
-                          <div className="flex items-center gap-2 mb-4">
-                            <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><rect width="18" height="18" x="3" y="4" rx="2" ry="2"/><line x1="16" x2="16" y1="2" y2="6"/><line x1="8" x2="8" y1="2" y2="6"/><line x1="3" x2="21" y1="10" y2="10"/></svg>
-                            <span className="font-label text-xs uppercase tracking-widest text-on-surface-variant">December 4-6, 2026</span>
+                        <div className="md:col-span-7 p-8 md:p-12 flex flex-col justify-center">
+                          <p className="font-label text-secondary text-xs font-bold uppercase tracking-widest mb-4">2026 Season</p>
+                          <h3 className="font-headline text-3xl md:text-4xl font-bold text-primary-container tracking-tight">Season complete. See you in 2027.</h3>
+                          <p className="mt-4 text-on-surface-variant text-lg leading-relaxed max-w-2xl">
+                            We wrapped up our 2026 races in Laredo and San Antonio. Thanks to everyone who ran, volunteered, and showed up for the pack this year.
+                          </p>
+                          <div className="mt-8 flex flex-wrap gap-4">
+                            <Link href="/events" className="text-primary font-bold font-label text-sm uppercase tracking-tighter hover:gap-4 transition-all flex items-center gap-2">
+                              See Season Highlights
+                              <ArrowRight className="w-4 h-4" />
+                            </Link>
+                            <Link href="/contact" className="text-on-surface-variant font-bold font-label text-sm uppercase tracking-tighter hover:text-primary transition-colors">
+                              Join the Pack
+                            </Link>
                           </div>
-                          <h3 className="font-headline text-2xl font-bold text-primary-container mb-4">San Antonio Marathon &apos;26</h3>
-                          <p className="text-on-surface-variant mb-6 line-clamp-2">Join the Grizzly pack as we take on the streets of the Historic San Antonio.</p>
-                          <Link href="/events" className="text-primary font-bold font-label text-sm uppercase tracking-tighter hover:gap-4 transition-all flex items-center gap-2">
-                            Event Details
-                            <ArrowRight className="w-4 h-4" />
-                          </Link>
-                        </div>
-                      </div>
-
-                      {/* Event Card 2 */}
-                      <div className="group bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500">
-                        <div className="aspect-[16/10] overflow-hidden relative">
-                          <Image
-                            src="/gallery/trails/DSC00326.jpg"
-                            alt="Hill Country Trail"
-                            fill
-                            className="object-cover group-hover:scale-105 transition-transform duration-700"
-                          />
-                        </div>
-                        <div className="p-8">
-                          <div className="flex items-center gap-2 mb-4">
-                            <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M17 3a2.85 2.83 0 1 1 4 4L7.5 20.5 2 22l1.5-5.5Z"/></svg>
-                            <span className="font-label text-xs uppercase tracking-widest text-on-surface-variant">Sep 5, 2026</span>
-                          </div>
-                          <h3 className="font-headline text-2xl font-bold text-primary-container mb-4">Bear Country Nigh Trek</h3>
-                          <p className="text-on-surface-variant mb-6 line-clamp-2">A two day event in the beautiful trails of Waco Texas</p>
-                          <Link href="/events" className="text-primary font-bold font-label text-sm uppercase tracking-tighter hover:gap-4 transition-all flex items-center gap-2">
-                            Event Details
-                            <ArrowRight className="w-4 h-4" />
-                          </Link>
-                        </div>
-                      </div>
-
-                      {/* Event Card 3 */}
-                      <div className="group bg-surface-container-lowest rounded-xl overflow-hidden hover:shadow-xl transition-all duration-500">
-                        <div className="aspect-[16/10] overflow-hidden relative">
-                          <Image
-                            src="/gallery/community/johnycarlos.jpg"
-                            alt="Weekly Coffee Run"
-                            fill
-                            className="object-cover group-hover:scale-105 transition-transform duration-700"
-                          />
-                        </div>
-                        <div className="p-8">
-                          <div className="flex items-center gap-2 mb-4">
-                            <svg xmlns="http://www.w3.org/2000/svg" className="w-4 h-4 text-secondary" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
-                            <span className="font-label text-xs uppercase tracking-widest text-on-surface-variant">November 2026</span>
-                          </div>
-                          <h3 className="font-headline text-2xl font-bold text-primary-container mb-4">Laredo Marathon</h3>
-                          <p className="text-on-surface-variant mb-6 line-clamp-2">Come join us for the Laredo Marathon for our second year in a row!</p>
-                          <Link href="/events" className="text-primary font-bold font-label text-sm uppercase tracking-tighter hover:gap-4 transition-all flex items-center gap-2">
-                            Event Details
-                            <ArrowRight className="w-4 h-4" />
-                          </Link>
                         </div>
                       </div>
                     </div>
