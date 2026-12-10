@@ -18,14 +18,23 @@ const Blog = () => {
 
   const blogs = [
     {
+      id: 'gbrc2026YearRecap',
+      title: 'GBRC 2026: A Year of Miles, Lessons, and Mighty Roars',
+      date: 'December 2026',
+      category: 'Community',
+      image: '/gallery/events/2026-season/938213818_18507386854097242_8022176038429641875_n.jpg',
+      excerpt: 'Three cities. Three marathons. One year that humbled us and made us laugh for the Grizzly Bear Running Club. From Austin to Laredo to San Antonio, here\'s how our 2026 season unfolded.',
+      link: '/blog/blogStories/gbrc2026YearRecap',
+      featured: true
+    },
+    {
       id: 'madeOfIron',
       title: 'Made of Iron: My Austin Marathon Journey',
       date: 'February 15, 2026',
       category: 'Race Reports',
       image: '/blogPhotos/austinMarathon26/austinMarathon_johny_running.jpg',
       excerpt: 'Twenty-six miles of grit, elevation, and the relentless heat of the Texas sun. Here\'s how I pushed through the wall at mile 20 and found a new version of myself.',
-      link: '/blog/blogStories/austinmarathonrun26',
-      featured: true
+      link: '/blog/blogStories/austinmarathonrun26'
     },
     {
       id: 'austinMarathon',
